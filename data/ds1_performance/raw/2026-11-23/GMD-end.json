@@ -1,0 +1,31 @@
+{
+  "source": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock",
+  "session": "2026-11-23",
+  "symbol": "GMD",
+  "resolution": "1D",
+  "currency": "VND",
+  "price_multiplier": 1000,
+  "fetched_at": "2026-11-24T04:42:00.417568+07:00",
+  "payload_sha256": "cd9e0d2f63019a9b9490fa32833e95c59d77c55f835936b0982659a2f56df6f2",
+  "payload": {
+    "t": [
+      1795399200
+    ],
+    "o": [
+      50
+    ],
+    "h": [
+      52
+    ],
+    "l": [
+      49.6
+    ],
+    "c": [
+      51.9
+    ],
+    "v": [
+      2383100
+    ],
+    "nextTime": 0
+  }
+}

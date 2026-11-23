@@ -1,0 +1,31 @@
+{
+  "source": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock",
+  "session": "2026-11-23",
+  "symbol": "MSB",
+  "resolution": "1D",
+  "currency": "VND",
+  "price_multiplier": 1000,
+  "fetched_at": "2026-11-24T04:41:56.087223+07:00",
+  "payload_sha256": "92192f6c2591553c6cf23cc0ba29c0a8da2ed324987f7f15be90a0a24d54b02b",
+  "payload": {
+    "t": [
+      1795399200
+    ],
+    "o": [
+      16.5
+    ],
+    "h": [
+      16.55
+    ],
+    "l": [
+      16.35
+    ],
+    "c": [
+      16.45
+    ],
+    "v": [
+      3122100
+    ],
+    "nextTime": 0
+  }
+}
