@@ -1,0 +1,31 @@
+{
+  "source": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock",
+  "session": "2026-11-25",
+  "symbol": "ANV",
+  "resolution": "1D",
+  "currency": "VND",
+  "price_multiplier": 1000,
+  "fetched_at": "2026-11-26T02:36:49.136870+07:00",
+  "payload_sha256": "6fe7e8d6fa3b51778d7ce9befd712ae0a017e9b8e1eed820e455c1d8f6ff986a",
+  "payload": {
+    "t": [
+      1795572000
+    ],
+    "o": [
+      15.7
+    ],
+    "h": [
+      15.9
+    ],
+    "l": [
+      15.6
+    ],
+    "c": [
+      15.75
+    ],
+    "v": [
+      340500
+    ],
+    "nextTime": 0
+  }
+}

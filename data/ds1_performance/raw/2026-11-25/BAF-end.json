@@ -1,0 +1,31 @@
+{
+  "source": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock",
+  "session": "2026-11-25",
+  "symbol": "BAF",
+  "resolution": "1D",
+  "currency": "VND",
+  "price_multiplier": 1000,
+  "fetched_at": "2026-11-26T02:36:51.186162+07:00",
+  "payload_sha256": "8e6be09e1a814e9981a1afc99bf6e5a13ad415b32e67b1bf38092a5931224dd5",
+  "payload": {
+    "t": [
+      1795572000
+    ],
+    "o": [
+      30.95
+    ],
+    "h": [
+      30.95
+    ],
+    "l": [
+      30.5
+    ],
+    "c": [
+      30.6
+    ],
+    "v": [
+      893100
+    ],
+    "nextTime": 0
+  }
+}
