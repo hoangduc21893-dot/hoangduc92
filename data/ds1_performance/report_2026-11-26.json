@@ -1,0 +1,698 @@
+{
+  "status": "PRICE_VALIDATED",
+  "returns_status": "RETURNS_UNVERIFIED",
+  "reference_equal_weight_change_pct": -4.580498814930205,
+  "reference_up": 2,
+  "reference_down": 15,
+  "reference_flat": 0,
+  "reference_ranking": [
+    "MSB",
+    "PET",
+    "NT2",
+    "HDB",
+    "BAF",
+    "HPG",
+    "VIX",
+    "DBC",
+    "NKG",
+    "MWG",
+    "DHC",
+    "HAH",
+    "VHC",
+    "TCB",
+    "GMD",
+    "VGC",
+    "ANV"
+  ],
+  "provenance": {
+    "collector_commit": "1215051c97b4efb5e49f120428f0a41021a46f94",
+    "run_url": "https://github.com/hoangduc21893-dot/hoangduc92/actions/runs/45882571676",
+    "payload_hash": "SHA256 of json.dumps(payload, sort_keys=True, allow_nan=False), UTF-8",
+    "entry_prices": "Historical DNSE observations fetched at collection time, not original-entry snapshots"
+  },
+  "date": "2026-11-26",
+  "source": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock",
+  "resolution": "1D",
+  "currency": "VND",
+  "price_multiplier": 1000,
+  "verified_count": 0,
+  "expected_count": 17,
+  "watchlist_version": "DS1-2026-11-18",
+  "prices_validated_count": 17,
+  "collected_at": "2026-11-27T02:18:01.660640+07:00",
+  "scope": "close-to-close price return; excludes fees, taxes and cash dividends; T+0 is entry session",
+  "equal_weight_return_pct": null,
+  "wins": null,
+  "losses": null,
+  "flats": null,
+  "top": [],
+  "bottom": [],
+  "rows": [
+    {
+      "symbol": "MSB",
+      "added_date": "2026-09-22",
+      "start_date": "2026-09-22",
+      "end_date": "2026-11-26",
+      "start_close_vnd": 13500,
+      "end_close_vnd": 16400,
+      "t_plus": 47,
+      "return_pct": null,
+      "outcome": null,
+      "verified": false,
+      "warning": "",
+      "payload_sha256": [
+        "20a90763de9b2e38eae04b4e8e13432982279fffd13139838a4350da46728264",
+        "961b0ea93ac772b08afb7284a9080ae7f8245f46c589200b6b8c71c731f325b8"
+      ],
+      "prices_validated": true,
+      "start_bar": {
+        "timestamp": 1790042400,
+        "close_vnd": 13500,
+        "volume": 19351700
+      },
+      "end_bar": {
+        "timestamp": 1795658400,
+        "close_vnd": 16400,
+        "volume": 7933600
+      },
+      "reference_change_pct": 21.48148148148148,
+      "price_status": "PRICE_VALIDATED",
+      "returns_status": "RETURNS_UNVERIFIED",
+      "corporate_action_audit": {
+        "status": "UNVERIFIED",
+        "manual_adjustment_applied": false,
+        "note": "All corporate actions and DNSE adjustment basis require independent review; no additional adjustment."
+      },
+      "error": "adjustment basis unverified: return withheld",
+      "reference_rank": 1
+    },
+    {
+      "symbol": "HAH",
+      "added_date": "2026-09-22",
+      "start_date": "2026-09-22",
+      "end_date": "2026-11-26",
+      "start_close_vnd": 48300,
+      "end_close_vnd": 44500,
+      "t_plus": 47,
+      "return_pct": null,
+      "outcome": null,
+      "verified": false,
+      "warning": "",
+      "payload_sha256": [
+        "3387d13c2ea2ce894fe978357cde2b6c38319c35e209d4143355522af540c00c",
+        "cf203717b88ca004112381f17f391d1229839941c850bfb54a9e70787bd76ca6"
+      ],
+      "prices_validated": true,
+      "start_bar": {
+        "timestamp": 1790042400,
+        "close_vnd": 48300,
+        "volume": 1147100
+      },
+      "end_bar": {
+        "timestamp": 1795658400,
+        "close_vnd": 44500,
+        "volume": 398100
+      },
+      "reference_change_pct": -7.867494824016563,
+      "price_status": "PRICE_VALIDATED",
+      "returns_status": "RETURNS_UNVERIFIED",
+      "corporate_action_audit": {
+        "status": "UNVERIFIED",
+        "manual_adjustment_applied": false,
+        "note": "All corporate actions and DNSE adjustment basis require independent review; no additional adjustment."
+      },
+      "error": "adjustment basis unverified: return withheld",
+      "reference_rank": 12
+    },
+    {
+      "symbol": "VGC",
+      "added_date": "2026-09-22",
+      "start_date": "2026-09-22",
+      "end_date": "2026-11-26",
+      "start_close_vnd": 41000,
+      "end_close_vnd": 36750,
+      "t_plus": 47,
+      "return_pct": null,
+      "outcome": null,
+      "verified": false,
+      "warning": "",
+      "payload_sha256": [
+        "492aa104fbc2473a320a444833a10b698c1f9d1a1dce2bc0bfd8ce6174995a2f",
+        "ea9b9c8f4a20088b5c71979a035d3432c8c4526b31220284af7633b0b9ab763d"
+      ],
+      "prices_validated": true,
+      "start_bar": {
+        "timestamp": 1790042400,
+        "close_vnd": 41000,
+        "volume": 436500
+      },
+      "end_bar": {
+        "timestamp": 1795658400,
+        "close_vnd": 36750,
+        "volume": 508400
+      },
+      "reference_change_pct": -10.365853658536585,
+      "price_status": "PRICE_VALIDATED",
+      "returns_status": "RETURNS_UNVERIFIED",
+      "corporate_action_audit": {
+        "status": "UNVERIFIED",
+        "manual_adjustment_applied": false,
+        "note": "All corporate actions and DNSE adjustment basis require independent review; no additional adjustment."
+      },
+      "error": "adjustment basis unverified: return withheld",
+      "reference_rank": 16
+    },
+    {
+      "symbol": "PET",
+      "added_date": "2026-09-22",
+      "start_date": "2026-09-22",
+      "end_date": "2026-11-26",
+      "start_close_vnd": 41500,
+      "end_close_vnd": 46000,
+      "t_plus": 47,
+      "return_pct": null,
+      "outcome": null,
+      "verified": false,
+      "warning": "",
+      "payload_sha256": [
+        "d4fd3003ae617f4149a83c5abd47b97b31d14ce0dbf132a9a2df581bd5ce61cc",
+        "8c452f9ca31f5b25dd0f9e2d7ae2b9003f0d2ea5d641b07ac0b98521ceba4aba"
+      ],
+      "prices_validated": true,
+      "start_bar": {
+        "timestamp": 1790042400,
+        "close_vnd": 41500,
+        "volume": 1647800
+      },
+      "end_bar": {
+        "timestamp": 1795658400,
+        "close_vnd": 46000,
+        "volume": 356200
+      },
+      "reference_change_pct": 10.843373493975903,
+      "price_status": "PRICE_VALIDATED",
+      "returns_status": "RETURNS_UNVERIFIED",
+      "corporate_action_audit": {
+        "status": "UNVERIFIED",
+        "manual_adjustment_applied": false,
+        "note": "All corporate actions and DNSE adjustment basis require independent review; no additional adjustment."
+      },
+      "error": "adjustment basis unverified: return withheld",
+      "reference_rank": 2
+    },
+    {
+      "symbol": "DHC",
+      "added_date": "2026-09-23",
+      "start_date": "2026-09-23",
+      "end_date": "2026-11-26",
+      "start_close_vnd": 37810,
+      "end_close_vnd": 34900,
+      "t_plus": 46,
+      "return_pct": null,
+      "outcome": null,
+      "verified": false,
+      "warning": "",
+      "payload_sha256": [
+        "38c4aa9cde57305401e00ed13dee6b7156ce84891bde1f94f0fc7a31416b5f63",
+        "05a19a5bf8dd5f40fa53119a6ffd25f9d645e60efd30b0d98ed2ef4733dae6fc"
+      ],
+      "prices_validated": true,
+      "start_bar": {
+        "timestamp": 1790128800,
+        "close_vnd": 37810,
+        "volume": 774800
+      },
+      "end_bar": {
+        "timestamp": 1795658400,
+        "close_vnd": 34900,
+        "volume": 386200
+      },
+      "reference_change_pct": -7.696376619941814,
+      "price_status": "PRICE_VALIDATED",
+      "returns_status": "RETURNS_UNVERIFIED",
+      "corporate_action_audit": {
+        "status": "UNVERIFIED",
+        "manual_adjustment_applied": false,
+        "note": "All corporate actions and DNSE adjustment basis require independent review; no additional adjustment."
+      },
+      "error": "adjustment basis unverified: return withheld",
+      "reference_rank": 11
+    },
+    {
+      "symbol": "MWG",
+      "added_date": "2026-09-25",
+      "start_date": "2026-09-25",
+      "end_date": "2026-11-26",
+      "start_close_vnd": 72430,
+      "end_close_vnd": 67000,
+      "t_plus": 44,
+      "return_pct": null,
+      "outcome": null,
+      "verified": false,
+      "warning": "",
+      "payload_sha256": [
+        "c2f5663c2b9d5c4f29a8e9bb63921b2d77a40bb071afb0c58635f5d0eb1ac18b",
+        "06ae59de8f6fd97c9ef448fad9d08489fafb40dc13ee2b03bdf4c77752e94b89"
+      ],
+      "prices_validated": true,
+      "start_bar": {
+        "timestamp": 1790301600,
+        "close_vnd": 72430,
+        "volume": 1778600
+      },
+      "end_bar": {
+        "timestamp": 1795658400,
+        "close_vnd": 67000,
+        "volume": 5345100
+      },
+      "reference_change_pct": -7.4968935523954165,
+      "price_status": "PRICE_VALIDATED",
+      "returns_status": "RETURNS_UNVERIFIED",
+      "corporate_action_audit": {
+        "status": "UNVERIFIED",
+        "manual_adjustment_applied": false,
+        "note": "All corporate actions and DNSE adjustment basis require independent review; no additional adjustment."
+      },
+      "error": "adjustment basis unverified: return withheld",
+      "reference_rank": 10
+    },
+    {
+      "symbol": "HDB",
+      "added_date": "2026-10-02",
+      "start_date": "2026-10-02",
+      "end_date": "2026-11-26",
+      "start_close_vnd": 21880,
+      "end_close_vnd": 21400,
+      "t_plus": 39,
+      "return_pct": null,
+      "outcome": null,
+      "verified": false,
+      "warning": "Review corporate actions: no manual adjustment",
+      "payload_sha256": [
+        "6b670f35f034a016eaab0f7239305053d30e71920345fdbecc5a1d611020622f",
+        "c90b7d5831fc8daa02a92cdf8b968f78d5015e6dc107136d0d25d6ecb8d2cb72"
+      ],
+      "prices_validated": true,
+      "start_bar": {
+        "timestamp": 1790906400,
+        "close_vnd": 21880,
+        "volume": 15620900
+      },
+      "end_bar": {
+        "timestamp": 1795658400,
+        "close_vnd": 21400,
+        "volume": 10446300
+      },
+      "reference_change_pct": -2.1937842778793417,
+      "price_status": "PRICE_VALIDATED",
+      "returns_status": "RETURNS_UNVERIFIED",
+      "corporate_action_audit": {
+        "status": "UNVERIFIED",
+        "manual_adjustment_applied": false,
+        "note": "All corporate actions and DNSE adjustment basis require independent review; no additional adjustment."
+      },
+      "error": "adjustment basis unverified: return withheld",
+      "reference_rank": 4
+    },
+    {
+      "symbol": "ANV",
+      "added_date": "2026-10-08",
+      "start_date": "2026-10-08",
+      "end_date": "2026-11-26",
+      "start_close_vnd": 17640,
+      "end_close_vnd": 14950,
+      "t_plus": 35,
+      "return_pct": null,
+      "outcome": null,
+      "verified": false,
+      "warning": "",
+      "payload_sha256": [
+        "45f2907c1331ce0d004b5f054aca9b99e3fe81e713e236c8b01b357d592ff49a",
+        "befb8c69adece68ba22c7bf56c69862a221aba13127cd3cb07920ccf338d05f4"
+      ],
+      "prices_validated": true,
+      "start_bar": {
+        "timestamp": 1791424800,
+        "close_vnd": 17640,
+        "volume": 2336600
+      },
+      "end_bar": {
+        "timestamp": 1795658400,
+        "close_vnd": 14950,
+        "volume": 962000
+      },
+      "reference_change_pct": -15.249433106575964,
+      "price_status": "PRICE_VALIDATED",
+      "returns_status": "RETURNS_UNVERIFIED",
+      "corporate_action_audit": {
+        "status": "UNVERIFIED",
+        "manual_adjustment_applied": false,
+        "note": "All corporate actions and DNSE adjustment basis require independent review; no additional adjustment."
+      },
+      "error": "adjustment basis unverified: return withheld",
+      "reference_rank": 17
+    },
+    {
+      "symbol": "VHC",
+      "added_date": "2026-10-08",
+      "start_date": "2026-10-08",
+      "end_date": "2026-11-26",
+      "start_close_vnd": 53000,
+      "end_close_vnd": 48000,
+      "t_plus": 35,
+      "return_pct": null,
+      "outcome": null,
+      "verified": false,
+      "warning": "",
+      "payload_sha256": [
+        "a3b941488a36b0a11b33d20cc7741deca6857aca8bfc17cfea403c2528497138",
+        "d05979d13039216d9bced22a313a7af7c10bd091c76b5e451e38fb6c9f534272"
+      ],
+      "prices_validated": true,
+      "start_bar": {
+        "timestamp": 1791424800,
+        "close_vnd": 53000,
+        "volume": 1101500
+      },
+      "end_bar": {
+        "timestamp": 1795658400,
+        "close_vnd": 48000,
+        "volume": 555200
+      },
+      "reference_change_pct": -9.433962264150944,
+      "price_status": "PRICE_VALIDATED",
+      "returns_status": "RETURNS_UNVERIFIED",
+      "corporate_action_audit": {
+        "status": "UNVERIFIED",
+        "manual_adjustment_applied": false,
+        "note": "All corporate actions and DNSE adjustment basis require independent review; no additional adjustment."
+      },
+      "error": "adjustment basis unverified: return withheld",
+      "reference_rank": 13
+    },
+    {
+      "symbol": "GMD",
+      "added_date": "2026-10-10",
+      "start_date": "2026-10-12",
+      "end_date": "2026-11-26",
+      "start_close_vnd": 54100,
+      "end_close_vnd": 48850,
+      "t_plus": 33,
+      "return_pct": null,
+      "outcome": null,
+      "verified": false,
+      "warning": "Review corporate actions: no manual adjustment",
+      "payload_sha256": [
+        "521cf793e48859d8e6680a8df59d7f6d03cb7c76668b1e396f8d01b486e9b987",
+        "b6a717e389a1b87c46153358f04de3a5bd193979a45496a8cc4c8ee5cfb1fc09"
+      ],
+      "prices_validated": true,
+      "start_bar": {
+        "timestamp": 1791770400,
+        "close_vnd": 54100,
+        "volume": 1927700
+      },
+      "end_bar": {
+        "timestamp": 1795658400,
+        "close_vnd": 48850,
+        "volume": 4149000
+      },
+      "reference_change_pct": -9.704251386321626,
+      "price_status": "PRICE_VALIDATED",
+      "returns_status": "RETURNS_UNVERIFIED",
+      "corporate_action_audit": {
+        "status": "UNVERIFIED",
+        "manual_adjustment_applied": false,
+        "note": "All corporate actions and DNSE adjustment basis require independent review; no additional adjustment."
+      },
+      "error": "adjustment basis unverified: return withheld",
+      "reference_rank": 15
+    },
+    {
+      "symbol": "HPG",
+      "added_date": "2026-10-10",
+      "start_date": "2026-10-12",
+      "end_date": "2026-11-26",
+      "start_close_vnd": 20700,
+      "end_close_vnd": 19600,
+      "t_plus": 33,
+      "return_pct": null,
+      "outcome": null,
+      "verified": false,
+      "warning": "",
+      "payload_sha256": [
+        "ac5a8ce2cef61ba6a1b36b5f31be21cc83e69bb5c5ef5ef071a7566bc91b7750",
+        "85a3454fb0bc693204ad511abcc3422ba3c18842614db19feabb3a4bc63b8598"
+      ],
+      "prices_validated": true,
+      "start_bar": {
+        "timestamp": 1791770400,
+        "close_vnd": 20700,
+        "volume": 31127600
+      },
+      "end_bar": {
+        "timestamp": 1795658400,
+        "close_vnd": 19600,
+        "volume": 24564700
+      },
+      "reference_change_pct": -5.314009661835748,
+      "price_status": "PRICE_VALIDATED",
+      "returns_status": "RETURNS_UNVERIFIED",
+      "corporate_action_audit": {
+        "status": "UNVERIFIED",
+        "manual_adjustment_applied": false,
+        "note": "All corporate actions and DNSE adjustment basis require independent review; no additional adjustment."
+      },
+      "error": "adjustment basis unverified: return withheld",
+      "reference_rank": 6
+    },
+    {
+      "symbol": "TCB",
+      "added_date": "2026-10-10",
+      "start_date": "2026-10-12",
+      "end_date": "2026-11-26",
+      "start_close_vnd": 21730,
+      "end_close_vnd": 19650,
+      "t_plus": 33,
+      "return_pct": null,
+      "outcome": null,
+      "verified": false,
+      "warning": "",
+      "payload_sha256": [
+        "e01a0c0b3c926af5d824f55ab9a2f8338f713bcbee9c15794bcf9dfbf5fcdcc6",
+        "4e86f4c5d85b5c36b8c7924fe07c95e39c438feaf13d9a9a653124a25964c13f"
+      ],
+      "prices_validated": true,
+      "start_bar": {
+        "timestamp": 1791770400,
+        "close_vnd": 21730,
+        "volume": 21292500
+      },
+      "end_bar": {
+        "timestamp": 1795658400,
+        "close_vnd": 19650,
+        "volume": 22712700
+      },
+      "reference_change_pct": -9.572020248504371,
+      "price_status": "PRICE_VALIDATED",
+      "returns_status": "RETURNS_UNVERIFIED",
+      "corporate_action_audit": {
+        "status": "UNVERIFIED",
+        "manual_adjustment_applied": false,
+        "note": "All corporate actions and DNSE adjustment basis require independent review; no additional adjustment."
+      },
+      "error": "adjustment basis unverified: return withheld",
+      "reference_rank": 14
+    },
+    {
+      "symbol": "BAF",
+      "added_date": "2026-11-18",
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-26",
+      "start_close_vnd": 31150,
+      "end_close_vnd": 29900,
+      "t_plus": 6,
+      "return_pct": null,
+      "outcome": null,
+      "verified": false,
+      "warning": "",
+      "payload_sha256": [
+        "04f33ea4e2b8b0bca91a92e790b1a4f272e95a4608eae8fe06886f06fa135ae0",
+        "8328ab577b42490aa5eefa29301db9b1e0d1c1ada671e040bcb1e002f32b880e"
+      ],
+      "prices_validated": true,
+      "start_bar": {
+        "timestamp": 1794967200,
+        "close_vnd": 31150,
+        "volume": 1395600
+      },
+      "end_bar": {
+        "timestamp": 1795658400,
+        "close_vnd": 29900,
+        "volume": 1743800
+      },
+      "reference_change_pct": -4.012841091492777,
+      "price_status": "PRICE_VALIDATED",
+      "returns_status": "RETURNS_UNVERIFIED",
+      "corporate_action_audit": {
+        "status": "UNVERIFIED",
+        "manual_adjustment_applied": false,
+        "note": "All corporate actions and DNSE adjustment basis require independent review; no additional adjustment."
+      },
+      "error": "adjustment basis unverified: return withheld",
+      "reference_rank": 5
+    },
+    {
+      "symbol": "VIX",
+      "added_date": "2026-11-18",
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-26",
+      "start_close_vnd": 12650,
+      "end_close_vnd": 11900,
+      "t_plus": 6,
+      "return_pct": null,
+      "outcome": null,
+      "verified": false,
+      "warning": "",
+      "payload_sha256": [
+        "64b48e5b1e972448054a06edde7bd22e15333de30b17bc594035fa821574d002",
+        "0576f0db0052a8333af6efec3a6e0085e9b35e0190482f6265a198fe22a02d3e"
+      ],
+      "prices_validated": true,
+      "start_bar": {
+        "timestamp": 1794967200,
+        "close_vnd": 12650,
+        "volume": 29169100
+      },
+      "end_bar": {
+        "timestamp": 1795658400,
+        "close_vnd": 11900,
+        "volume": 56072400
+      },
+      "reference_change_pct": -5.928853754940712,
+      "price_status": "PRICE_VALIDATED",
+      "returns_status": "RETURNS_UNVERIFIED",
+      "corporate_action_audit": {
+        "status": "UNVERIFIED",
+        "manual_adjustment_applied": false,
+        "note": "All corporate actions and DNSE adjustment basis require independent review; no additional adjustment."
+      },
+      "error": "adjustment basis unverified: return withheld",
+      "reference_rank": 7
+    },
+    {
+      "symbol": "NKG",
+      "added_date": "2026-11-18",
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-26",
+      "start_close_vnd": 12050,
+      "end_close_vnd": 11250,
+      "t_plus": 6,
+      "return_pct": null,
+      "outcome": null,
+      "verified": false,
+      "warning": "",
+      "payload_sha256": [
+        "ece464b084c925c7fa368fd7f16be60a221425fe87637425563ba35d3a940c1e",
+        "2090e438f6c8514b503d404d9204febd5ba26406d06a75e2cd3b89f83ad7bad6"
+      ],
+      "prices_validated": true,
+      "start_bar": {
+        "timestamp": 1794967200,
+        "close_vnd": 12050,
+        "volume": 10200700
+      },
+      "end_bar": {
+        "timestamp": 1795658400,
+        "close_vnd": 11250,
+        "volume": 10174700
+      },
+      "reference_change_pct": -6.639004149377594,
+      "price_status": "PRICE_VALIDATED",
+      "returns_status": "RETURNS_UNVERIFIED",
+      "corporate_action_audit": {
+        "status": "UNVERIFIED",
+        "manual_adjustment_applied": false,
+        "note": "All corporate actions and DNSE adjustment basis require independent review; no additional adjustment."
+      },
+      "error": "adjustment basis unverified: return withheld",
+      "reference_rank": 9
+    },
+    {
+      "symbol": "DBC",
+      "added_date": "2026-11-18",
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-26",
+      "start_close_vnd": 16600,
+      "end_close_vnd": 15500,
+      "t_plus": 6,
+      "return_pct": null,
+      "outcome": null,
+      "verified": false,
+      "warning": "",
+      "payload_sha256": [
+        "5e4547d53f34147f12bf9b8ee285348598d52a1e1f5607675452738f0e3d7da1",
+        "a2d40f2c23f6403139e4e1c21eab459598f3256e32e22669dd1a672da62e64b5"
+      ],
+      "prices_validated": true,
+      "start_bar": {
+        "timestamp": 1794967200,
+        "close_vnd": 16600,
+        "volume": 4983900
+      },
+      "end_bar": {
+        "timestamp": 1795658400,
+        "close_vnd": 15500,
+        "volume": 3645100
+      },
+      "reference_change_pct": -6.626506024096385,
+      "price_status": "PRICE_VALIDATED",
+      "returns_status": "RETURNS_UNVERIFIED",
+      "corporate_action_audit": {
+        "status": "UNVERIFIED",
+        "manual_adjustment_applied": false,
+        "note": "All corporate actions and DNSE adjustment basis require independent review; no additional adjustment."
+      },
+      "error": "adjustment basis unverified: return withheld",
+      "reference_rank": 8
+    },
+    {
+      "symbol": "NT2",
+      "added_date": "2026-11-18",
+      "start_date": "2026-11-18",
+      "end_date": "2026-11-26",
+      "start_close_vnd": 23900,
+      "end_close_vnd": 23400,
+      "t_plus": 6,
+      "return_pct": null,
+      "outcome": null,
+      "verified": false,
+      "warning": "",
+      "payload_sha256": [
+        "da784e8eb99b866ae6c0837d946429816033dfbcfc55827216a160f4d27cc1c4",
+        "22115c9ddeb69261825489133b063922f0380a78f40255ecff864738cdb603cb"
+      ],
+      "prices_validated": true,
+      "start_bar": {
+        "timestamp": 1794967200,
+        "close_vnd": 23900,
+        "volume": 1035300
+      },
+      "end_bar": {
+        "timestamp": 1795658400,
+        "close_vnd": 23400,
+        "volume": 762100
+      },
+      "reference_change_pct": -2.092050209205021,
+      "price_status": "PRICE_VALIDATED",
+      "returns_status": "RETURNS_UNVERIFIED",
+      "corporate_action_audit": {
+        "status": "UNVERIFIED",
+        "manual_adjustment_applied": false,
+        "note": "All corporate actions and DNSE adjustment basis require independent review; no additional adjustment."
+      },
+      "error": "adjustment basis unverified: return withheld",
+      "reference_rank": 3
+    }
+  ]
+}

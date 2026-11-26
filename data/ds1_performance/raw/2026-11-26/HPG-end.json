@@ -1,0 +1,31 @@
+{
+  "source": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock",
+  "session": "2026-11-26",
+  "symbol": "HPG",
+  "resolution": "1D",
+  "currency": "VND",
+  "price_multiplier": 1000,
+  "fetched_at": "2026-11-27T02:18:06.841266+07:00",
+  "payload_sha256": "85a3454fb0bc693204ad511abcc3422ba3c18842614db19feabb3a4bc63b8598",
+  "payload": {
+    "t": [
+      1795658400
+    ],
+    "o": [
+      20
+    ],
+    "h": [
+      20.1
+    ],
+    "l": [
+      19.6
+    ],
+    "c": [
+      19.6
+    ],
+    "v": [
+      24564700
+    ],
+    "nextTime": 0
+  }
+}
