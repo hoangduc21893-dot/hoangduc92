@@ -1,0 +1,31 @@
+{
+  "source": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock",
+  "session": "2026-12-07",
+  "symbol": "NKG",
+  "resolution": "1D",
+  "currency": "VND",
+  "price_multiplier": 1000,
+  "fetched_at": "2026-12-08T06:19:50.706491+07:00",
+  "payload_sha256": "430b845f5994effe3461e22ea65760026820fc62b8b2872c48797dd8fdcd9907",
+  "payload": {
+    "t": [
+      1796608800
+    ],
+    "o": [
+      11.25
+    ],
+    "h": [
+      11.45
+    ],
+    "l": [
+      11.15
+    ],
+    "c": [
+      11.3
+    ],
+    "v": [
+      2421900
+    ],
+    "nextTime": 0
+  }
+}

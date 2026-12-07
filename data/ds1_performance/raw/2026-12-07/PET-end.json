@@ -1,0 +1,31 @@
+{
+  "source": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock",
+  "session": "2026-12-07",
+  "symbol": "PET",
+  "resolution": "1D",
+  "currency": "VND",
+  "price_multiplier": 1000,
+  "fetched_at": "2026-12-08T06:19:44.432150+07:00",
+  "payload_sha256": "dabe27d445980672305de75757a7c1e0080e076833f94bb96630ace230ba06b2",
+  "payload": {
+    "t": [
+      1796608800
+    ],
+    "o": [
+      47.5
+    ],
+    "h": [
+      48.35
+    ],
+    "l": [
+      47.05
+    ],
+    "c": [
+      47.65
+    ],
+    "v": [
+      112500
+    ],
+    "nextTime": 0
+  }
+}
