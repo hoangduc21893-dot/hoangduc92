@@ -1,0 +1,31 @@
+{
+  "source": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock",
+  "session": "2026-12-10",
+  "symbol": "TCB",
+  "resolution": "1D",
+  "currency": "VND",
+  "price_multiplier": 1000,
+  "fetched_at": "2026-12-11T09:55:00.064898+07:00",
+  "payload_sha256": "ab6d0f595e9375842ddb68e43c3c9be704dcc4c4103e5e0e8022aad68bbc69e6",
+  "payload": {
+    "t": [
+      1796868000
+    ],
+    "o": [
+      20.9
+    ],
+    "h": [
+      21.2
+    ],
+    "l": [
+      20.9
+    ],
+    "c": [
+      21.05
+    ],
+    "v": [
+      5827700
+    ],
+    "nextTime": 0
+  }
+}
