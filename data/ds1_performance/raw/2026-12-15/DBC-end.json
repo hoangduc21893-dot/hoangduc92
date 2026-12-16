@@ -1,0 +1,31 @@
+{
+  "source": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock",
+  "session": "2026-12-15",
+  "symbol": "DBC",
+  "resolution": "1D",
+  "currency": "VND",
+  "price_multiplier": 1000,
+  "fetched_at": "2026-12-16T11:33:25.089479+07:00",
+  "payload_sha256": "972e4263ae3c1c8e90fdabdf5e96f66b641df00effbb6fcb538f94af5ef76882",
+  "payload": {
+    "t": [
+      1797300000
+    ],
+    "o": [
+      15.15
+    ],
+    "h": [
+      15.5
+    ],
+    "l": [
+      15.15
+    ],
+    "c": [
+      15.4
+    ],
+    "v": [
+      1504000
+    ],
+    "nextTime": 0
+  }
+}
