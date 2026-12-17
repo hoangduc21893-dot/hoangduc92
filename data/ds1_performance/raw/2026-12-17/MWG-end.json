@@ -1,0 +1,31 @@
+{
+  "source": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock",
+  "session": "2026-12-17",
+  "symbol": "MWG",
+  "resolution": "1D",
+  "currency": "VND",
+  "price_multiplier": 1000,
+  "fetched_at": "2026-12-17T23:04:44.137308+07:00",
+  "payload_sha256": "a3983e20ede9dafd28d4e3b67ec87f7729875cc923fe6e1359dfe675d79520ce",
+  "payload": {
+    "t": [
+      1797472800
+    ],
+    "o": [
+      70.5
+    ],
+    "h": [
+      70.8
+    ],
+    "l": [
+      69.6
+    ],
+    "c": [
+      69.6
+    ],
+    "v": [
+      1823200
+    ],
+    "nextTime": 0
+  }
+}
