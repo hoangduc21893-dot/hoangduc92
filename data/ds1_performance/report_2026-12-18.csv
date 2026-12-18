@@ -1,0 +1,18 @@
+﻿symbol,added_date,start_date,end_date,start_close_vnd,end_close_vnd,t_plus,reference_rank,reference_change_pct,returns_status,return_pct,outcome,verified,warning,error
+MSB,2026-09-22,2026-09-22,2026-12-18,12500,15900,63,1,27.2,RETURNS_UNVERIFIED,,,False,,adjustment basis unverified: return withheld
+HAH,2026-09-22,2026-09-22,2026-12-18,48300,47550,63,4,-1.5527950310559007,RETURNS_UNVERIFIED,,,False,,adjustment basis unverified: return withheld
+VGC,2026-09-22,2026-09-22,2026-12-18,41000,39000,63,8,-4.878048780487805,RETURNS_UNVERIFIED,,,False,,adjustment basis unverified: return withheld
+PET,2026-09-22,2026-09-22,2026-12-18,41500,52000,63,2,25.301204819277107,RETURNS_UNVERIFIED,,,False,,adjustment basis unverified: return withheld
+DHC,2026-09-23,2026-09-23,2026-12-18,37810,33750,62,16,-10.73790002644803,RETURNS_UNVERIFIED,,,False,,adjustment basis unverified: return withheld
+MWG,2026-09-25,2026-09-25,2026-12-18,72430,69300,60,6,-4.32141377882093,RETURNS_UNVERIFIED,,,False,,adjustment basis unverified: return withheld
+HDB,2026-10-02,2026-10-02,2026-12-18,21880,20300,55,12,-7.221206581352834,RETURNS_UNVERIFIED,,,False,Review corporate actions: no manual adjustment,adjustment basis unverified: return withheld
+ANV,2026-10-08,2026-10-08,2026-12-18,17640,17250,51,5,-2.2108843537414966,RETURNS_UNVERIFIED,,,False,,adjustment basis unverified: return withheld
+VHC,2026-10-08,2026-10-08,2026-12-18,49750,45450,51,14,-8.64321608040201,RETURNS_UNVERIFIED,,,False,,adjustment basis unverified: return withheld
+GMD,2026-10-10,2026-10-12,2026-12-18,54100,48800,49,15,-9.796672828096119,RETURNS_UNVERIFIED,,,False,Review corporate actions: no manual adjustment,adjustment basis unverified: return withheld
+HPG,2026-10-10,2026-10-12,2026-12-18,20700,19800,49,7,-4.3478260869565215,RETURNS_UNVERIFIED,,,False,,adjustment basis unverified: return withheld
+TCB,2026-10-10,2026-10-12,2026-12-18,21730,20200,49,10,-7.040957202024851,RETURNS_UNVERIFIED,,,False,,adjustment basis unverified: return withheld
+BAF,2026-11-18,2026-11-18,2026-12-18,31150,30700,22,3,-1.4446227929373996,RETURNS_UNVERIFIED,,,False,,adjustment basis unverified: return withheld
+VIX,2026-11-18,2026-11-18,2026-12-18,12650,11750,22,11,-7.1146245059288535,RETURNS_UNVERIFIED,,,False,,adjustment basis unverified: return withheld
+NKG,2026-11-18,2026-11-18,2026-12-18,12050,10200,22,17,-15.352697095435685,RETURNS_UNVERIFIED,,,False,,adjustment basis unverified: return withheld
+DBC,2026-11-18,2026-11-18,2026-12-18,16600,15200,22,13,-8.433734939759036,RETURNS_UNVERIFIED,,,False,,adjustment basis unverified: return withheld
+NT2,2026-11-18,2026-11-18,2026-12-18,23900,22550,22,9,-5.648535564853557,RETURNS_UNVERIFIED,,,False,,adjustment basis unverified: return withheld
