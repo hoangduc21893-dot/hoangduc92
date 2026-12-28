@@ -1,0 +1,31 @@
+{
+  "source": "https://services.entrade.com.vn/chart-api/v2/ohlcs/stock",
+  "session": "2026-12-28",
+  "symbol": "VIX",
+  "resolution": "1D",
+  "currency": "VND",
+  "price_multiplier": 1000,
+  "fetched_at": "2026-12-29T03:21:18.566914+07:00",
+  "payload_sha256": "385dbed8c6db04e2e8edc88b928a9718329071b1d780f567ac9dc02b68bd2056",
+  "payload": {
+    "t": [
+      1798423200
+    ],
+    "o": [
+      11
+    ],
+    "h": [
+      11.2
+    ],
+    "l": [
+      10.4
+    ],
+    "c": [
+      10.4
+    ],
+    "v": [
+      31665900
+    ],
+    "nextTime": 0
+  }
+}
